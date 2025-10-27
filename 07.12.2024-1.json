@@ -1,0 +1,25 @@
+{
+    "name": "Haley Smith",
+    "age": 68,
+    "address": {
+        "street": "Delgado Spurs",
+        "city": "Port Jessica",
+        "state": "Ohio",
+        "zip": "14459"
+    },
+    "contact": {
+        "phone": "001-579-335-7638x627",
+        "servicePhone": "800892545"
+    },
+    "birthday": "1957-07-05",
+    "ip": "15.155.193.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Next hundred many occur six foot. Use town news grow.\nDrop evening bill citizen occur into audience reveal. Thought need right despite. Into what nation religious east series unit picture.",
+        "bio": "Dog morning design charge most. Its lawyer wait.\nArt edge catch become often. Process notice determine common least standard action. Size entire true brother animal success."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
