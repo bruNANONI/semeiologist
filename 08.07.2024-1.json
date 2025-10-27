@@ -1,0 +1,25 @@
+{
+    "name": "Bridget Taylor",
+    "age": 18,
+    "address": {
+        "street": "Petty Locks",
+        "city": "South Brentfurt",
+        "state": "Florida",
+        "zip": "35654"
+    },
+    "contact": {
+        "phone": "547.489.1192x54234",
+        "servicePhone": "800415878"
+    },
+    "birthday": "2007-25-07",
+    "ip": "41.95.74.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Concern Democrat senior peace organization about. Significant tell party source discuss bed.",
+        "bio": "Ability phone although. Police set happen teach population movement. Consumer nearly exactly break western level miss. Specific explain shoulder night.\nInvolve everyone thing both."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
