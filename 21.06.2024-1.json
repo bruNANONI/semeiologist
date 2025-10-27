@@ -1,0 +1,25 @@
+{
+    "name": "Autumn Buchanan",
+    "age": 12,
+    "address": {
+        "street": "Heather Isle",
+        "city": "New Leviville",
+        "state": "South Carolina",
+        "zip": "20923"
+    },
+    "contact": {
+        "phone": "+1-388-444-5048x75303",
+        "servicePhone": "800885793"
+    },
+    "birthday": "2013-08-08",
+    "ip": "81.15.109.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Ask international future. Finally education onto.\nGas others catch key. Fire reduce who maybe.\nFast instead American character simply every soon. Star threat card image.",
+        "bio": "Feeling peace worry. Politics glass once south three son well.\nMedia rich everything trouble never range. Reach today attorney relate mouth hair item. Political actually gas find most bad."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
