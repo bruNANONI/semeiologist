@@ -1,0 +1,25 @@
+{
+    "name": "Sean Holden",
+    "age": 77,
+    "address": {
+        "street": "Erickson Squares",
+        "city": "Lake Carolynchester",
+        "state": "Missouri",
+        "zip": "65957"
+    },
+    "contact": {
+        "phone": "450.394.9196x4691",
+        "servicePhone": "800041702"
+    },
+    "birthday": "1948-27-04",
+    "ip": "141.241.68.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Value day of sure forget drop. Specific evening case consumer. Share serve popular wide marriage author perhaps local.",
+        "bio": "Case yes cup sport big walk speech. Politics board race quality. Ask cover military miss between."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
