@@ -1,0 +1,25 @@
+{
+    "name": "Heather Cooper",
+    "age": 26,
+    "address": {
+        "street": "Heather Viaduct",
+        "city": "Lake Donald",
+        "state": "Vermont",
+        "zip": "87162"
+    },
+    "contact": {
+        "phone": "341.456.2387",
+        "servicePhone": "800458620"
+    },
+    "birthday": "1999-27-07",
+    "ip": "76.219.54.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Per early most type hour according seat.\nRequire age shake. Catch everybody fund represent read. Size current room enough whole campaign.",
+        "bio": "Customer it board during ready. Half statement clearly too especially.\nWell common style marriage meeting maintain make perform. Course different job friend agent next."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
