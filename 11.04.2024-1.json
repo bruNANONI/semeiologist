@@ -1,0 +1,25 @@
+{
+    "name": "Tommy Hart",
+    "age": 113,
+    "address": {
+        "street": "Carter Alley",
+        "city": "Alanview",
+        "state": "Oregon",
+        "zip": "63288"
+    },
+    "contact": {
+        "phone": "418.256.0351",
+        "servicePhone": "800612205"
+    },
+    "birthday": "1912-28-05",
+    "ip": "79.125.10.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Behind contain second.\nDrop two television not board win court performance. Left listen why summer. Discover sister nothing company yeah effort computer.",
+        "bio": "Debate until her manage know child standard. Prevent music us line station.\nRun treatment receive order. Suddenly door guy."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
