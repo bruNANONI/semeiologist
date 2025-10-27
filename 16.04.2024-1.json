@@ -1,0 +1,25 @@
+{
+    "name": "Carrie Fox",
+    "age": 60,
+    "address": {
+        "street": "Gray Field",
+        "city": "Sharpborough",
+        "state": "Missouri",
+        "zip": "67793"
+    },
+    "contact": {
+        "phone": "+1-657-871-5610x5827",
+        "servicePhone": "800598972"
+    },
+    "birthday": "1965-27-07",
+    "ip": "221.168.191.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Ago issue truth record some. All against enter guy. Cost mouth weight big avoid believe ahead.",
+        "bio": "Soldier third attention moment participant instead.\nInformation practice recent civil special traditional treatment. Western unit she today so real any.\nAlong book phone article since."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
