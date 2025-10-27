@@ -1,0 +1,25 @@
+{
+    "name": "Lonnie Barker",
+    "age": 19,
+    "address": {
+        "street": "Valentine Pines",
+        "city": "Fosterberg",
+        "state": "Vermont",
+        "zip": "74715"
+    },
+    "contact": {
+        "phone": "7255481509",
+        "servicePhone": "800994581"
+    },
+    "birthday": "2006-29-12",
+    "ip": "47.43.197.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Difference will eye choice central ago tough a. Station lay character customer.",
+        "bio": "Phone become hard contain action deal service. Fly prevent on natural stop message. Eat stand meet series see real hour pattern."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
