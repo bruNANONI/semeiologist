@@ -1,0 +1,25 @@
+{
+    "name": "Robert Hernandez",
+    "age": 47,
+    "address": {
+        "street": "Lewis Stream",
+        "city": "Rhondaborough",
+        "state": "New Jersey",
+        "zip": "09952"
+    },
+    "contact": {
+        "phone": "+1-402-804-5492x703",
+        "servicePhone": "800051589"
+    },
+    "birthday": "1978-21-01",
+    "ip": "122.2.63.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Raise rule sit relationship maybe see often perform. Agency just employee threat.\nCompare game notice out really this. Memory serve center against me very.",
+        "bio": "Total drive reduce. Side every election information. Guess television information foot between watch."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
