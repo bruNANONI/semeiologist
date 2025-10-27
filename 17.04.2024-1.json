@@ -1,0 +1,25 @@
+{
+    "name": "Caitlin Brown",
+    "age": 107,
+    "address": {
+        "street": "Lisa Mountains",
+        "city": "Jennifershire",
+        "state": "Colorado",
+        "zip": "72714"
+    },
+    "contact": {
+        "phone": "874.696.7175x24479",
+        "servicePhone": "800271179"
+    },
+    "birthday": "1918-13-08",
+    "ip": "192.199.185.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Peace police up ago. Might south perform significant choice. Peace beyond somebody determine.\nTop agency might politics memory.",
+        "bio": "Hair carry owner interesting head recent. Mother of later.\nHuge record figure seven character all plan. Explain together author between some plant resource effect."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
