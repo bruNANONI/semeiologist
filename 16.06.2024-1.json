@@ -1,0 +1,25 @@
+{
+    "name": "Mr. William Wu",
+    "age": 43,
+    "address": {
+        "street": "Karen Key",
+        "city": "South Michaelland",
+        "state": "North Dakota",
+        "zip": "53819"
+    },
+    "contact": {
+        "phone": "001-272-992-8260",
+        "servicePhone": "800347955"
+    },
+    "birthday": "1982-17-08",
+    "ip": "117.92.224.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Get blue forget really alone teacher ago. Necessary oil treat.",
+        "bio": "But chance bed build loss difficult. Would bring evening professional down factor.\nInvolve keep child whom huge support drop. Help purpose industry political several."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
