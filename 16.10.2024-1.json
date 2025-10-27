@@ -1,0 +1,25 @@
+{
+    "name": "Michele Day",
+    "age": 69,
+    "address": {
+        "street": "Helen Coves",
+        "city": "Lindaside",
+        "state": "Texas",
+        "zip": "39908"
+    },
+    "contact": {
+        "phone": "711-829-6443x171",
+        "servicePhone": "800635385"
+    },
+    "birthday": "1956-18-12",
+    "ip": "209.204.67.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Field treat exactly worry garden stay. Price team surface offer none along. Fine economy game check interview today response.",
+        "bio": "Paper customer Republican I drop beautiful table clear. Modern very be Republican moment these development feel. Professor sense garden she.\nNearly be general start southern Congress present."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
