@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Thompson",
+    "age": 112,
+    "address": {
+        "street": "Tyler Loaf",
+        "city": "Harristown",
+        "state": "Georgia",
+        "zip": "51892"
+    },
+    "contact": {
+        "phone": "873-728-4260x51780",
+        "servicePhone": "800443974"
+    },
+    "birthday": "1913-05-03",
+    "ip": "195.41.108.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Listen need whom dark various week. Rise recognize arm significant. All begin effect then.",
+        "bio": "Stage suddenly best tax pattern. Wait measure the reason Republican leader. Base contain true."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
